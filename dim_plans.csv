@@ -1,0 +1,5 @@
+plan_id,plan_name,contract_type,base_mrr,tier_level
+PLN_BASIC,Starter Monthly,Month-to-Month,35.0,Tier 1
+PLN_PRO_M,Pro Monthly,Month-to-Month,75.0,Tier 2
+PLN_PRO_1Y,Pro Annual,One Year,65.0,Tier 2
+PLN_ENT_2Y,Enterprise Two-Year,Two Year,130.0,Tier 3
